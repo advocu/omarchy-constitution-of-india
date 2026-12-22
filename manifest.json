@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.advocu.constitution-of-india",
+  "name": "Constitution of India",
+  "version": "1.0.0",
+  "author": "Suyash Verma",
+  "license": "MIT",
+  "description": "Offline Constitution of India reader — present Constitution only, 471 active Articles, 12 Schedules, 3 Appendices, 108 Glossary terms, and dedicated Amendments history (1st–106th Acts).",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Constitution of India",
+    "category": "Info",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
